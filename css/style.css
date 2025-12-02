@@ -1,0 +1,191 @@
+/* --- Global Reset and Shared Styles --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* * FIX: Allows the index.html page to scroll by ensuring the body height is auto
+ * and explicitly allowing overflow.
+ */
+html, body {
+    height: auto; 
+    min-height: 100vh; /* Ensures the page is at least full height for smaller content */
+    overflow-y: auto; /* Explicitly enable scrolling */
+}
+
+header {
+    background-color: #013369; /* NFL Blue */
+    color: white;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.instruction {
+    font-style: italic;
+    font-size: 1.1em;
+}
+
+/* --- Team Selection Grid Styles (index.html) --- */
+#team-selection-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.team-card {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    cursor: pointer; 
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-align: center;
+}
+
+.team-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-color: #013369; 
+}
+
+.team-logo {
+    width: 80px; 
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.team-name {
+    font-size: 1.0em;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+
+/* ---------------------------------------------------------------------------------- */
+/* --- MAP PAGE SPECIFIC STYLES (map.html) --- */
+/* ---------------------------------------------------------------------------------- */
+
+/* Apply necessary constraints only for the map view to ensure full-screen map */
+#map {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%; 
+    height: 100vh; /* Map should take up full viewport height */
+}
+
+/* Ensure the body on the map page is set for full screen viewing */
+body:has(#map) {
+    height: 100vh;
+    overflow: hidden; 
+}
+
+/* Control Panel Styling */
+#controls-panel {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    max-width: 90%;
+    text-align: left;
+}
+
+/* Return Button Style */
+.return-button {
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 15px;
+    background-color: #f0f0f0; 
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.return-button:hover {
+    background-color: #e0e0e0;
+}
+
+#mileage-info {
+    margin-bottom: 20px;
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+}
+
+#cumulative-miles {
+    font-size: 1.8em;
+    color: #cc0033; /* NFL Red */
+    margin: 5px 0 10px 0;
+}
+
+/* Week Controls (Only prev button and slider remain) */
+#week-controls {
+    display: flex; 
+    align-items: center;
+    gap: 10px; 
+    margin-bottom: 10px;
+}
+
+#week-controls button {
+    padding: 8px 12px;
+    background-color: #013369; /* NFL Blue */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: background-color 0.2s;
+}
+
+#week-controls button:hover {
+    background-color: #002244;
+}
+
+#week-controls button:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+/* Slider styling */
+#week-controls #week-slider {
+    flex-grow: 1; 
+}
+
+#week-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8em;
+    color: #666;
+}
+
+/* Custom marker style for the logo */
+.team-logo-marker {
+    background-size: cover;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 0 5px rgba(0,0,0,0.5);
+    cursor: pointer;
+}

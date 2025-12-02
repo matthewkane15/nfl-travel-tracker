@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title id="map-title">Team Travel Tracker Map</title>
+    <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+    <!-- Mapbox GL CSS -->
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.css" rel="stylesheet">
+    <!-- Local CSS -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Map container -->
+    <div id="map"></div>
+
+    <!-- Control Panel -->
+    <div id="controls-panel">
+        <!-- Back to Selection Button -->
+        <button id="return-btn" class="return-button">← Back to Selection</button>
+        <h2 id="team-header">NFL Team Travel Tracker</h2>
+
+        <div id="mileage-info">
+            <!-- Display defaults to "Home" when week is 0 -->
+            <h3>Cumulative Mileage (Week <span id="current-week-display">Home</span>)</h3>
+            <p id="cumulative-miles">0 Miles</p>
+            <p id="weekly-details">Team is currently at their home stadium.</p>
+        </div>
+
+        <!-- Week Controls (Previous Button and Slider ONLY) -->
+        <div id="week-controls">
+            <!-- Button starts disabled as Week 0 is the minimum -->
+            <button id="prev-week-btn" disabled>&lt; Previous Week</button>
+            <!-- Slider starts at 0 (Home/Pre-Season) and goes to 18 -->
+            <input type="range" id="week-slider" min="0" max="18" value="0">
+        </div>
+        
+        <div id="week-labels">
+            <span>Home</span>
+            <span>Week 18</span>
+        </div>
+    </div>
+
+    <!-- Mapbox GL JS -->
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.js"></script>
+    <script>
+        // CRITICAL: You MUST replace 'YOUR_NEW_UNRESTRICTED_MAPBOX_TOKEN_HERE' with your actual token
+        mapboxgl.accessToken = 'pk.eyJ1IjoibWthbmU4OCIsImEiOiJjbWljaWF6aWUxbWM5MmxxMDUxc3FiY3JpIn0.mDi1iGZMF97AX_V8ZvXCYQ'; 
+    </script>
+    
+    <!-- Local JS -->
+    <script src="js/map.js"></script>
+</body>
+</html>

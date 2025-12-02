@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFL Travel Tracker - Select Team</title>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>NFL Travel Tracker</h1>
+        <p class="instruction">Select a team to view their season travel and cumulative mileage.</p>
+    </header>
+    
+    <!-- This container is where the team cards are generated. Scrolling is enabled in style.css -->
+    <div id="team-selection-grid">
+        <!-- Team cards will be injected here by js/index.js -->
+    </div>
+
+    <!-- The data array below contains the essential info to build the cards and link to the map -->
+    <script>
+        // Note: This data is manually created to represent the teams you would have in your data folder.
+        // It is used by index.js to build the UI cards.
+        const ALL_TEAMS_DATA = [
+            { name: "Arizona Cardinals", clean_name: "cardinals" },
+            { name: "Atlanta Falcons", clean_name: "falcons" },
+            { name: "Baltimore Ravens", clean_name: "ravens" },
+            { name: "Buffalo Bills", clean_name: "bills" },
+            { name: "Carolina Panthers", clean_name: "panthers" },
+            { name: "Chicago Bears", clean_name: "bears" },
+            { name: "Cincinnati Bengals", clean_name: "bengals" },
+            { name: "Cleveland Browns", clean_name: "browns" },
+            { name: "Dallas Cowboys", clean_name: "cowboys" },
+            { name: "Denver Broncos", clean_name: "broncos" },
+            { name: "Detroit Lions", clean_name: "lions" },
+            { name: "Green Bay Packers", clean_name: "packers" },
+            { name: "Houston Texans", clean_name: "texans" },
+            { name: "Indianapolis Colts", clean_name: "colts" },
+            { name: "Jacksonville Jaguars", clean_name: "jaguars" },
+            { name: "Kansas City Chiefs", clean_name: "chiefs" },
+            { name: "Las Vegas Raiders", clean_name: "raiders" },
+            { name: "Los Angeles Chargers", clean_name: "chargers" },
+            { name: "Los Angeles Rams", clean_name: "rams" },
+            { name: "Miami Dolphins", clean_name: "dolphins" },
+            { name: "Minnesota Vikings", clean_name: "vikings" },
+            { name: "New England Patriots", clean_name: "patriots" },
+            { name: "New Orleans Saints", clean_name: "saints" },
+            { name: "New York Giants", clean_name: "giants" },
+            { name: "New York Jets", clean_name: "jets" },
+            { name: "Philadelphia Eagles", clean_name: "eagles" },
+            { name: "Pittsburgh Steelers", clean_name: "steelers" },
+            { name: "San Francisco 49ers", clean_name: "49ers" },
+            { name: "Seattle Seahawks", clean_name: "seahawks" },
+            { name: "Tampa Bay Buccaneers", clean_name: "buccaneers" },
+            { name: "Tennessee Titans", clean_name: "titans" },
+            { name: "Washington Commanders", clean_name: "commanders" }
+        ];
+    </script>
+    <script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+{
+    "team": "Cowboys",
+    "clean_name": "cowboys",
+    "home_coords": [
+        32.747776,
+        -97.09278
+    ],
+    "schedule": [
+        {
+            "week": 1,
+            "game": "@Eagles",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                36.900833,
+                -75.1675
+            ],
+            "weekly_miles": 2546.4,
+            "cumulative_miles": 2546.4
+        },
+        {
+            "week": 2,
+            "game": "Giants",
+            "is_away": false,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 2546.4
+        },
+        {
+            "week": 3,
+            "game": "@Bears",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                41.8623,
+                -87.6167
+            ],
+            "weekly_miles": 1632.2,
+            "cumulative_miles": 4178.6
+        },
+        {
+            "week": 4,
+            "game": "Packers",
+            "is_away": false,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 4178.6
+        },
+        {
+            "week": 5,
+            "game": "@Jets",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                40.8,
+                -74.066666
+            ],
+            "weekly_miles": 2770.2,
+            "cumulative_miles": 6948.8
+        },
+        {
+            "week": 6,
+            "game": "@Panthers",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                35.225834,
+                -80.852776
+            ],
+            "weekly_miles": 1889.8,
+            "cumulative_miles": 8838.6
+        },
+        {
+            "week": 7,
+            "game": "Commanders",
+            "is_away": false,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 8838.6
+        },
+        {
+            "week": 8,
+            "game": "@Broncos",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                39.74389,
+                -105.02
+            ],
+            "weekly_miles": 1308.5,
+            "cumulative_miles": 10147.1
+        },
+        {
+            "week": 9,
+            "game": "Cardinals",
+            "is_away": false,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 10147.1
+        },
+        {
+            "week": 10,
+            "game": "BYE",
+            "is_away": false,
+            "is_bye": true,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 10147.1
+        },
+        {
+            "week": 11,
+            "game": "@Raiders",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                36.090557,
+                -115.18389
+            ],
+            "weekly_miles": 2110.0,
+            "cumulative_miles": 12257.1
+        },
+        {
+            "week": 12,
+            "game": "Eagles",
+            "is_away": false,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 12257.1
+        },
+        {
+            "week": 13,
+            "game": "Chiefs",
+            "is_away": false,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 12257.1
+        },
+        {
+            "week": 14,
+            "game": "@Lions",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                42.34,
+                -83.045555
+            ],
+            "weekly_miles": 2026.4,
+            "cumulative_miles": 14283.4
+        },
+        {
+            "week": 15,
+            "game": "Vikings",
+            "is_away": false,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 14283.4
+        },
+        {
+            "week": 16,
+            "game": "Chargers",
+            "is_away": false,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "weekly_miles": 0,
+            "cumulative_miles": 14283.4
+        },
+        {
+            "week": 17,
+            "game": "@Commanders",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                38.907776,
+                -76.86444
+            ],
+            "weekly_miles": 2414.5,
+            "cumulative_miles": 16698.0
+        },
+        {
+            "week": 18,
+            "game": "@Giants",
+            "is_away": true,
+            "is_bye": false,
+            "start_coords": [
+                32.747776,
+                -97.09278
+            ],
+            "end_coords": [
+                40.8,
+                -74.066666
+            ],
+            "weekly_miles": 2770.2,
+            "cumulative_miles": 19468.2
+        }
+    ]
+}
